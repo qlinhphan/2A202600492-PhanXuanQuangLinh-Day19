@@ -1,0 +1,34 @@
+OpenAI was founded by Sam Altman, Elon Musk, Greg Brockman, Ilya Sutskever, Wojciech Zaremba, and John Schulman in 2015.
+OpenAI is headquartered in San Francisco.
+Sam Altman is the CEO of OpenAI.
+Microsoft invested 10 billion dollars in OpenAI in 2023.
+Microsoft is headquartered in Redmond.
+Satya Nadella is the CEO of Microsoft.
+Google acquired DeepMind in 2014.
+DeepMind is headquartered in London.
+Demis Hassabis is the CEO of DeepMind.
+Google is headquartered in Mountain View.
+Sundar Pichai is the CEO of Google.
+Google owns YouTube.
+YouTube is headquartered in San Bruno.
+Neal Mohan is the CEO of YouTube.
+Amazon acquired Whole Foods in 2017.
+Amazon is headquartered in Seattle.
+Andy Jassy is the CEO of Amazon.
+Anthropic was founded by Dario Amodei and Daniela Amodei in 2021.
+Anthropic is headquartered in San Francisco.
+Dario Amodei is the CEO of Anthropic.
+Amazon invested 4 billion dollars in Anthropic in 2023.
+Google invested 2 billion dollars in Anthropic in 2023.
+NVIDIA is headquartered in Santa Clara.
+Jensen Huang is the CEO of NVIDIA.
+NVIDIA partnered with Microsoft on AI infrastructure in 2024.
+Meta is headquartered in Menlo Park.
+Mark Zuckerberg is the CEO of Meta.
+Meta released Llama 3 in 2024.
+Apple is headquartered in Cupertino.
+Tim Cook is the CEO of Apple.
+Apple acquired Beats in 2014.
+Beats is headquartered in Culver City.
+Netflix is headquartered in Los Gatos.
+Ted Sarandos is the co-CEO of Netflix.
